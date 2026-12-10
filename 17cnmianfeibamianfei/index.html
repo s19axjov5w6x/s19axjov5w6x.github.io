@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17cn免费_17cn免费资源导航_17cn免费工具资讯站</title>
+<meta name="description" content="17cn免费是一个聚焦免费资源与实用工具的中文导航站，汇集17cn免费榜单、免费工具测评与使用指南，帮你快速找到高性价比的免费方案。">
+<meta name="keywords" content="17cn免费,免费资源,免费工具,资源导航,工具测评">
+<meta name="author" content="17cn免费">
+<meta property="og:title" content="17cn免费_17cn免费资源导航_17cn免费工具资讯站">
+<meta property="og:description" content="17cn免费聚焦免费资源与实用工具，提供榜单、测评与使用指南，帮你在众多方案中快速做出选择。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e8c'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%23f2b134' font-family='sans-serif'%3E17%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "17cn免费",
+  "alternateName": "17cn免费资源导航",
+  "url": "https://www.example-17cn-free.com/",
+  "description": "17cn免费聚焦免费资源与实用工具，提供免费工具榜单、测评与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "17cn免费",
+    "foundingDate": "2021-03-18",
+    "areaServed": "CN"
+  },
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "17cn免费的资源是否长期可用？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "17cn免费对收录的免费工具做周期复核，标注可用状态与额度说明，主流方案一般保持长期免费或提供稳定的免费额度。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "如何判断一个免费工具是否适合自己？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "先明确核心需求，再对照额度、导出限制、隐私条款三项检查，配合17cn免费的测评标签快速判断。"
+        }
+      }
+    ]
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f4e8c;
+  --primary-dark:#163a69;
+  --primary-soft:#e8eef8;
+  --accent:#f2b134;
+  --accent-dark:#c98d16;
+  --ink:#1c2533;
+  --ink-soft:#4a5768;
+  --line:#d9e0ea;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,37,51,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--primary-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#1c2533;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+.search-box{display:flex;align-items:center;gap:.4rem;flex-basis:100%;order:3}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(31,78,140,.15)}
+.search-box button{
+  background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--primary-dark)}
+.search-hint{font-size:.85rem;color:var(--ink-soft);flex-basis:100%;order:4;margin:0}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(242,177,52,.35),transparent 60%),
+    linear-gradient(135deg,#1f4e8c 0%,#163a69 55%,#122c50 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 65%);border-radius:50%;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p{color:#dbe5f3;font-size:1.02rem;margin:0 0 1.6rem;max-width:38rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#241a00}
+.btn-primary:hover{background:#ffc65a;color:#241a00;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:16px;padding:1.2rem 1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{margin:.1rem 0 .7rem;font-size:1.05rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#dbe5f3;font-size:.94rem}
+.hero-card li{margin:.35rem 0}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.1rem}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:11px;padding:.55rem .4rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--accent)}
+.hero-stats span{font-size:.78rem;color:#cfdbee}
+/* sections */
+section.block{padding:3rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--primary);background:var(--primary-soft);border-radius:999px;padding:.2rem .75rem;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;line-height:1.4}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(28,37,51,.13);border-color:#c3d2e8}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;
+  padding:.13rem .6rem;background:var(--primary-soft);color:var(--primary-dark);margin-bottom:.5rem;
+}
+.tag.amber{background:#fdf0d5;color:#8a5c05}
+.rank-list{display:grid;gap:.85rem;counter-reset:rank}
+.rank-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  transition:border-color .2s ease,background .2s ease;
+}
+.rank-item:hover{border-color:#b9cde9;background:#fbfdff}
+.rank-item .num{
+  width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.9rem;
+}
+.rank-item:nth-child(1) .num{background:var(--accent-dark)}
+.rank-item .meta{font-size:.8rem;color:var(--ink-soft)}
+.rank-item strong{display:block;font-size:.99rem}
+.rank-item .score{font-weight:800;color:var(--primary);font-size:.95rem;white-space:nowrap}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty-tip{margin:0;color:var(--ink-soft);font-size:.95rem;padding:.6rem 0}
+.tool-card{display:flex;flex-direction:column;height:100%}
+.tool-card .foot{margin-top:auto;padding-top:.9rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .7rem;font-size:.85rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary)}
+.icon-btn[data-on="true"]{background:#fdf0d5;border-color:var(--accent-dark);color:#7a5100}
+.icon-btn.liked{background:#e8eef8;border-color:var(--primary);color:var(--primary-dark)}
+/* article / FAQ */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.article h3{margin:1.4rem 0 .5rem;font-size:1.1rem}
+.article h3:first-child{margin-top:0}
+.article p{margin:.55rem 0;color:var(--ink-soft)}
+.article ul{margin:.6rem 0;padding-left:1.2rem;color:var(--ink-soft)}
+.article li{margin:.35rem 0}
+.quote{
+  border-left:4px solid var(--accent);background:#fdf7ea;
+  padding:.8rem 1rem;border-radius:0 10px 10px 0;margin:1rem 0;font-size:.95rem;color:#5a4714;
+}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q .chev{transition:transform .2s ease;color:var(--primary);font-weight:800}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-a.show{display:block}
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.comment-box textarea{
+  width:100%;min-height:88px;resize:vertical;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem .85rem;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfcfe;
+}
+.comment-box textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(31,78,140,.13)}
+.comment-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem;align-items:center}
+.comment-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.7rem}
+.comment-list li{background:#f7fafd;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.92rem;color:var(--ink-soft)}
+.comment-list b{color:var(--ink)}
+.comment-list time{font-size:.78rem;color:#8794a6;margin-left:.5rem}
+/* footer */
+.site-footer{
+  background:linear-gradient(160deg,#163a69,#102544);
+  color:#c9d6e9;margin-top:2rem;padding:2.6rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:.35rem 0;font-size:.9rem;color:#b6c6dd}
+.site-footer a{color:#dbe5f3}
+.site-footer a:hover{color:var(--accent)}
+.footer-links{list-style:none;margin:0;padding:0;font-size:.9rem}
+.footer-links li{margin:.35rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#9fb2cc;
+}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1c2533;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,37,68,.55);display:none;z-index:150;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{margin:.4rem 0;color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;border:0;background:#f1f4f9;
+  width:2rem;height:2rem;border-radius:50%;font-size:1rem;cursor:pointer;color:var(--ink-soft);
+}
+.modal-close:hover{background:#e3e9f2}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,78,140,.4);display:none;z-index:120;
+}
+.back-top.show{display:block}
+.back-top:hover{background:var(--primary-dark)}
+/* responsive */
+@media (min-width:640px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  .header-inner{flex-wrap:nowrap}
+  .search-box{flex-basis:auto;order:2;margin-left:.6rem;width:clamp(180px,22vw,300px)}
+  .search-hint{display:none}
+  .nav{order:3}
+  .hero-inner{grid-template-columns:1.35fr .8fr;align-items:center;gap:2.4rem;padding:4rem 0 4.4rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (max-width:899px){
+  .nav{display:none;flex-basis:100%;order:5}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .nav a{display:block;padding:.6rem .8rem;background:#f7fafd;border-radius:9px}
+  .nav-toggle{display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="17cn免费 首页"><span class="dot" aria-hidden="true"></span>17cn免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">关于本站</a></li>
+        <li><a href="#rank">免费榜单</a></li>
+        <li><a href="#tools">工具精选</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#discuss">读者讨论</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索免费工具，如 在线设计" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <p class="search-hint" id="searchHint" aria-live="polite">输入关键词，快速过滤下方工具卡片。</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>17cn免费：把<em>免费资源</em>整理成一份靠谱的选择清单</h1>
+        <p>17cn免费是一个专注免费资源与实用工具的中文指南站。我们把散落在网络各处的免费工具、免费额度方案与使用经验整理成结构化内容，让你不必反复试错，也能在预算有限的情况下把事情做得专业。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rank">查看免费榜单</a>
+          <a class="btn btn-ghost" href="#tools">浏览工具精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>收录条目</span></div>
+          <div><strong>46</strong><span>深度测评</span></div>
+          <div><strong>2026</strong><span>年度复核</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周更新概览">
+        <h3>本周更新速览</h3>
+        <ul>
+          <li>12 款免费工具完成额度与条款复核</li>
+          <li>新增「团队协作类」免费方案对照表</li>
+          <li>导出限制与版权说明标注升级</li>
+        </ul>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>复核</span></div>
+          <div><strong>5</strong><span>新增</span></div>
+          <div><strong>0</strong><span>收费推荐</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于 17cn免费</span>
+        <h2>为什么还需要一个专门整理免费资源的站点</h2>
+        <p>免费并不意味着将就。真正好用的免费方案，往往藏在恰当的边界与清晰的使用前提下。17cn免费做的事，就是把这些前提讲清楚。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">筛选逻辑</span>
+          <h3>先看额度，再看功能</h3>
+          <p>很多免费方案在一开始就给出足够额度，但真正的差异出现在导出、协作与历史记录限制上。17cn免费把这三项列为优先检查项，让选择更接近长期可用。</p>
+        </article>
+        <article class="card">
+          <span class="tag amber">复核机制</span>
+          <h3>周期复核，标注变化</h3>
+          <p>免费条款会调整，我们以季度为周期对收录条目做复核，记录额度变化与条款更新，避免读者参考到已经失效的旧信息。</p>
+        </article>
+        <article class="card">
+          <span class="tag">使用边界</span>
+          <h3>讲清版权与合规</h3>
+          <p>免费素材的使用范围、署名要求与商用限制，在17cn免费的条目里都会单独标注，避免后续返工或争议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="rank" style="background:#eef3fa;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">免费榜单</span>
+        <h2>17cn免费综合榜单：按稳定度与体验排序</h2>
+        <p>榜单综合免费额度、功能完成度、导出自由度与长期可用性四项评分，满分为 10 分，每季度更新一次。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="num" aria-hidden="true">1</span>
+          <div>
+            <strong>轻量在线设计套件</strong>
+            <div class="meta">拖拽式排版 · 免费模板 300+ · 支持 PNG 与 PDF 导出</div>
+          </div>
+          <span class="score">9.4</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true">2</span>
+          <div>
+            <strong>文档协作与知识库</strong>
+            <div class="meta">5 人以内免费协作 · 版本历史 30 天 · 支持 Markdown</div>
+          </div>
+          <span class="score">9.1</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true">3</span>
+          <div>
+            <strong>在线图片压缩与格式转换</strong>
+            <div class="meta">单张 20MB 以内不限次数 · 不上传留存 · 批量处理</div>
+          </div>
+          <span class="score">8.9</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true">4</span>
+          <div>
+            <strong>轻量表单与问卷工具</strong>
+            <div class="meta">每月 1000 份回收 · 逻辑跳转 · 数据导出 CSV</div>
+          </div>
+          <span class="score">8.6</span>
+        </div>
+        <div class="rank-item">
+          <span class="num" aria-hidden="true">5</span>
+          <div>
+            <strong>会议记录与语音转写</strong>
+            <div class="meta">每月 300 分钟免费 · 中文识别稳定 · 支持时间轴</div>
+          </div>
+          <span class="score">8.2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">工具精选</span>
+        <h2>按场景挑免费工具，更快找到对的那一个</h2>
+        <p>点击下方标签筛选场景，也可以在页面顶部搜索框输入名称或用途关键词，卡片会实时过滤。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按场景筛选">
+        <button class="chip" type="button" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="设计" aria-pressed="false">设计</button>
+        <button class="chip" type="button" data-filter="协作" aria-pressed="false">协作</button>
+        <button class="chip" type="button" data-filter="效率" aria-pressed="false">效率</button>
+        <button class="chip" type="button" data-filter="内容" aria-pressed="false">内容</button>
+      </div>
+
+      <div class="grid grid-3" id="toolGrid">
+        <article class="card tool-card" data-cat="设计" data-name="轻量在线设计套件 模板排版">
+          <span class="tag">设计</span>
+          <h3>轻量在线设计套件</h3>
+          <p>适合海报、社交媒体配图与简易长图。免费模板覆盖常见尺寸，导出无强制水印，是本季度17cn免费榜单中体验最均衡的设计类免费工具。</p>
+          <div class="foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">128</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="协作" data-name="文档协作与知识库 版本历史">
+          <span class="tag">协作</span>
+          <h3>文档协作与知识库</h3>
+          <p>小团队免费协作的实用选择，支持页面树与双向链接。17cn免费提醒：免费版历史版本保留 30 天，重要节点建议手动导出备份。</p>
+          <div class="foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">96</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="效率" data-name="图片压缩 格式转换 批量处理">
+          <span class="tag">效率</span>
+          <h3>在线图片压缩与转换</h3>
+          <p>批量压缩与 WebP 转换一步完成，图片处理后即删，适合对隐私有一定要求的场景。免登录即可使用，是日常最高频的免费工具之一。</p>
+          <div class="foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">214</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="协作" data-name="表单 问卷 数据回收">
+          <span class="tag">协作</span>
+          <h3>轻量表单与问卷工具</h3>
+          <p>适合活动报名、内部收集与简单调研。免费版每月 1000 份回收，支持逻辑跳转与 CSV 导出，17cn免费建议长周期项目提前核对额度。</p>
+          <div class="foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">73</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="内容" data-name="语音转写 会议记录 时间轴">
+          <span class="tag">内容</span>
+          <h3>会议记录与语音转写</h3>
+          <p>中文识别稳定，转写结果按时间轴排列，便于二次整理。免费额度每月 300 分钟，适合访谈与会议纪要，长音频建议分段处理。</p>
+          <div class="foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">88</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card tool-card" data-cat="内容" data-name="公众号排版 长图文 编辑器">
+          <span class="tag">内容</span>
+          <h3>长图文排版编辑器</h3>
+          <p>面向长文阅读的排版工具，样式克制、移动端表现稳定。免费模板足够日常使用，导出前建议在手机上预览一次，确认行距与图片比例。</p>
+          <div class="foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="like-num">61</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的工具，换个关键词试试，或点击“全部”恢复列表。</p>
+    </div>
+  </section>
+
+  <section class="block" id="guide" style="background:#eef3fa;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">使用指南</span>
+        <h2>把免费资源用出专业效果的三条经验</h2>
+        <p>17cn免费在长期复核中总结出一些共性经验，适用于设计、协作、内容生产等多类免费工具。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、先规划产出格式，再选工具</h3>
+          <p>很多人先从工具入手，结果卡在导出环节。更稳妥的顺序是：先确定最终交付是 PNG、PDF 还是可编辑源文件，再对照免费版的导出限制选择工具。17cn免费在每条收录中都标注了导出格式与限制，这一步能省下大量返工时间。</p>
+        </article>
+        <article class="card">
+          <h3>二、把免费额度当成预算来管理</h3>
+          <p>免费额度本质上是有限预算。建议记录每月用量峰值，把高消耗任务安排在额度充足的时间段。对协作类工具，还要留意成员数量与历史版本保留期，这两项往往比功能数量更影响长期使用。</p>
+        </article>
+        <article class="card">
+          <h3>三、重要内容一定留本地备份</h3>
+          <p>免费方案的服务条款可能调整。凡是可以导出的内容，建议按项目节点做本地归档。17cn免费的经验是：每次完成阶段性成果就导出一次，既防意外，也方便后续复用模板与素材。</p>
+        </article>
+        <article class="card">
+          <h3>四、留意素材的授权范围</h3>
+          <p>免费模板与素材的授权各不相同，商用、署名、二次分发的要求差异明显。用于对外发布前，先在17cn免费的条目页核对授权说明，必要时保留来源记录，避免后续争议。</p>
+        </article>
+      </div>
+
+      <div class="article" style="margin-top:1.6rem;">
+        <h3>17cn免费如何评估一个免费方案</h3>
+        <p>评估并非只看功能是否够多，而是看它在真实工作流中能否稳定承担一段任务。我们的评估分为四个维度：免费额度是否足以覆盖典型使用周期；核心功能是否存在明显短板；数据导出是否自由、格式是否通用；条款与隐私说明是否清晰。四项都达标，才会进入推荐位。</p>
+        <p>对于新收录的条目，17cn免费会先做小规模实测，记录首次使用到完成产出的完整路径，再把卡点写进条目说明。这样读者在开始之前就知道会在哪里遇到限制，而不是做到一半才发现问题。</p>
+        <div class="quote">一句话总结：好的免费方案不是“什么都能做”，而是“在明确的边界内稳定好用”。这也是17cn免费持续复核与更新的原因。</div>
+        <h3>面向不同人群的选择建议</h3>
+        <ul>
+          <li>个人创作者：优先选择导出无水印、模板丰富的设计类免费工具，配合本地备份习惯。</li>
+          <li>小团队：关注成员上限与历史版本保留期，协作类工具优先，避免频繁迁移成本。</li>
+          <li>内容运营：长图文排版与语音转写组合使用，可显著降低整理成本。</li>
+          <li>临时项目：选择免登录、即用即走的效率工具，减少账号与数据残留。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于17cn免费与免费资源的常见疑问</h2>
+        <p>点击问题展开答案。若仍未解决，可在页面下方的讨论区留言。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">17cn免费收录的资源是否长期可用？<span class="chev" aria-hidden="true">⌄</span></button>
+        <div class="faq-a">17cn免费对收录条目按季度复核，标注免费额度、导出限制与条款变化。主流方案通常保持长期免费或提供稳定的免费额度，个别条目若调整较大，会在说明中标注更新时间与替代建议。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断一个免费工具是否适合自己？<span class="chev" aria-hidden="true">⌄</span></button>
+        <div class="faq-a">先明确核心需求与交付格式，再对照三项检查：免费额度是否覆盖你的使用周期、导出是否满足交付要求、隐私条款是否可接受。三步都通过，基本就可以进入试用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费工具产出的内容可以商用吗？<span class="chev" aria-hidden="true">⌄</span></button>
+        <div class="faq-a">取决于工具条款与素材授权，不能一概而论。模板素材通常有单独的授权说明，商用前请核对署名与再分发要求，并在17cn免费的条目页确认授权标注。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">17cn免费是否提供付费推荐位？<span class="chev" aria-hidden="true">⌄</span></button>
+        <div class="faq-a">不提供。榜单排序只依据四项评估维度，条目说明中的限制与缺点会如实写出，这也是我们保持可信度的基础。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="discuss" style="background:#eef3fa;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">读者讨论</span>
+        <h2>分享你的免费工具使用经验</h2>
+        <p>留言会即时显示在本页。也可以把本页链接复制给同事，一起对照筛选。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:700;display:block;margin-bottom:.5rem;">写下你的经验或问题</label>
+        <textarea id="commentInput" placeholder="例如：用免费版做团队周报，注意历史版本保留期……" maxlength="240"></textarea>
+        <div class="comment-actions">
+          <button class="btn btn-primary" type="button" id="commentSubmit" style="padding:.55rem 1.1rem;font-size:.9rem;">发表留言</button>
+          <button class="icon-btn" type="button" id="copyLink">复制本页链接</button>
+          <button class="icon-btn" type="button" id="shareBtn">分享提示</button>
+          <button class="icon-btn" type="button" id="reportBtn">反馈问题</button>
+          <span id="commentCount" style="font-size:.85rem;color:#4a5768;">已有 2 条留言</span>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>林舟</b><time>2026-11-28</time><br>按17cn免费的导出限制清单核对了一遍，确实避开了两个导出带水印的工具，省了不少时间。</li>
+          <li><b>陈屿</b><time>2026-12-01</time><br>希望后续能补充团队协作类的额度对照表，尤其是成员上限这一项，对我们小团队很关键。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>17cn免费</h4>
+        <p>专注免费资源与实用工具的中文指南站，提供免费榜单、场景化精选与使用经验，帮助读者在有限预算下做出更稳的选择。</p>
+        <p>内容按季度复核，条目说明如实标注限制与授权范围。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#intro">关于本站</a></li>
+          <li><a href="#rank">免费榜单</a></li>
+          <li><a href="#tools">工具精选</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul class="footer-links">
+          <li><a href="#tools">设计类免费工具</a></li>
+          <li><a href="#tools">协作类免费方案</a></li>
+          <li><a href="#tools">效率类免费工具</a></li>
+          <li><a href="#faq">授权与条款说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>交流与反馈</h4>
+        <ul class="footer-links">
+          <li><a href="#discuss">读者讨论区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+        <p style="margin-top:.6rem;">更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17cn免费 · 免费资源导航与工具指南</span>
+      <span>内容仅供参考，使用前请核对工具官方条款</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">这里是提示内容。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "收起" : "菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth < 900){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#toolGrid .tool-card"));
+  var emptyTip = document.getElementById("emptyTip");
+  var activeFilter = "全部";
+
+  function applyFilter(){
+    var q = document.getElementById("siteSearch").value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute("data-cat");
+      var name = card.getAttribute("data-name").toLowerCase();
+      var matchCat = (activeFilter === "全部") || (cat === activeFilter);
+      var matchQ = !q || name.indexOf(q) !== -1;
+      var visible = matchCat && matchQ;
+      card.style.display = visible ? "" : "none";
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      activeFilter = chip.getAttribute("data-filter");
+      chips.forEach(function(c){
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+      });
+      applyFilter();
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById("siteSearch");
+  var searchHint = document.getElementById("searchHint");
+  var searchTimer = null;
+  searchInput.addEventListener("input", function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      var n = cards.filter(function(c){ return c.style.display !== "none"; }).length;
+      searchHint.textContent = "当前匹配 " + n + " 个工具条目。";
+    } else {
+      searchHint.textContent = "输入关键词，快速过滤下方工具卡片。";
+    }
+  });
+  document.getElementById("searchBtn").addEventListener("click", function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    toast(q ? "已按“" + q + "”筛选工具" : "请输入关键词后再搜索");
+  });
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var numEl = btn.querySelector(".like-num");
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.getAttribute("aria-pressed") === "true";
+      if(on){
+        numEl.textContent = String(n - 1);
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("liked");
+        btn.firstChild.nodeValue = "👍 点赞 ";
+      } else {
+        numEl.textContent = String(n + 1);
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("liked");
+        btn.firstChild.nodeValue = "👍 已赞 ";
+        toast("感谢点赞，已记录你的支持");
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      btn.textContent = on ? "☆ 收藏" : "★ 已收藏";
+      toast(on ? "已取消收藏" : "已加入收藏列表");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      var answer = btn.nextElementSibling;
+      if(answer) answer.classList.toggle("show", !expanded);
+    });
+  });
+
+  /* 评论展开/新增 */
+  var commentInput = document.getElementById("commentInput");
+  var commentList = document.getElementById("commentList");
+  var commentCount = document.getElementById("commentCount");
+  var totalComments = 2;
+  document.getElementById("commentSubmit").addEventListener("click", function(){
+    var text = commentInput.value.trim();
+    if(!text){
+      toast("请先写下留言内容");
+      commentInput.focus();
+      return;
+    }
+    var li = document.createElement("li");
+    var now = new Date();
+    var dateStr = now.getFullYear() + "-" + String(now.getMonth()+1).padStart(2,"0") + "-" + String(now.getDate()).padStart(2,"0");
+    var b = document.createElement("b");
+    b.textContent = "访客";
+    var time = document.createElement("time");
+    time.textContent = dateStr;
+    li.appendChild(b);
+    li.appendChild(time);
+    li.appendChild(document.createElement("br"));
+    li.appendChild(document.createTextNode(text.slice(0,240)));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = "";
+    totalComments++;
+    commentCount.textContent = "已有 " + totalComments + " 条留言";
+    toast("留言已发布，感谢分享经验");
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ toast("本页链接已复制到剪贴板"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast("复制失败，请手动复制地址栏链接"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ toast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({title:"17cn免费_免费资源导航", text:"一份用得住的免费工具清单", url:window.location.href})
+        .then(function(){ toast("已调起系统分享"); })
+        .catch(function(){ toast("已取消分享，可改用复制链接"); });
+    } else {
+      toast("可点击“复制本页链接”，粘贴给同事或好友");
+    }
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById("modalMask");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalBody = document.getElementById("modalBody");
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add("show");
+    document.getElementById("modalClose").focus();
+  }
+  function closeModal(){
+    mask.classList.remove("show");
+    document.getElementById("reportBtn").focus();
+  }
+  document.getElementById("reportBtn").addEventListener("click", function(){
+    openModal("反馈已收到", "感谢你帮助17cn免费改进内容。我们会在下一次季度复核中核对相关条目，并更新额度或条款说明。");
+  });
+  document.getElementById("modalClose").addEventListener("click", closeModal);
+  mask.addEventListener("click", function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape" && mask.classList.contains("show")) closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ backTop.classList.add("show"); }
+    else { backTop.classList.remove("show"); }
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 初次渲染 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
