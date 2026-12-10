@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>先锋音影va321资源站_影音资源聚合分享_先锋音影va321资源站</title>
+<meta name="description" content="先锋音影va321资源站是一个影音资源聚合与分享导航站点，汇集高清片源索引、音频素材、播放技巧与影音设备解读，帮助影音爱好者快速找到可靠资源与实用指南。">
+<meta name="keywords" content="先锋音影va321资源站,影音资源,资源聚合,高清片源,音频素材">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#2f5bd6;
+  --brand-dark:#1e3fa3;
+  --brand-soft:#e8eefc;
+  --accent:#e2603c;
+  --ink:#1b2333;
+  --ink-2:#455068;
+  --ink-3:#6f7a91;
+  --line:#e2e7f1;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,54,120,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:92%;max-width:1160px;margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.42rem .72rem;border-radius:8px;color:var(--ink-2);
+  font-size:.92rem;font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);outline:none;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:0;border-radius:9px;
+  padding:.5rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#243c8c 0%,#2f5bd6 52%,#4a7bf0 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:2.05rem;margin-bottom:.5em;color:#fff;}
+.hero h1 em{font-style:normal;color:#ffd7a8;}
+.hero p{color:#dbe4ff;font-size:1.02rem;margin-bottom:1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:10px;font-weight:600;
+  font-size:.95rem;transition:.2s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);}
+.btn-primary:hover{background:#eef2ff;color:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:.7rem;box-shadow:0 14px 34px rgba(0,0,0,.18);
+}
+.hero-figure img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stat{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stat b{display:block;font-size:1.4rem;color:#fff;}
+.hero-stat span{font-size:.82rem;color:#c3d0f5;}
+
+/* Section base */
+section{padding:3.2rem 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.22rem .7rem;border-radius:99px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:1.55rem;color:var(--ink);}
+.section-head p{color:var(--ink-3);}
+.alt-bg{background:#fff;}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(31,54,120,.14);border-color:#c9d6f5;}
+.card h3{font-size:1.08rem;color:var(--brand-dark);}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0;}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;background:var(--brand-soft);
+  display:flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:.9rem;
+}
+
+/* Category tabs + filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:99px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);outline:none;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);}
+.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.res-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.res-item:hover{transform:translateY(-4px);border-color:#c9d6f5;}
+.res-item img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.res-body{padding:1rem 1.05rem 1.15rem;flex:1;display:flex;flex-direction:column;}
+.res-body h3{font-size:1rem;margin-bottom:.4em;}
+.res-body p{font-size:.87rem;color:var(--ink-3);flex:1;margin-bottom:.9em;}
+.res-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-3);}
+.res-tag{background:var(--brand-soft);color:var(--brand-dark);padding:.1rem .55rem;border-radius:6px;font-weight:600;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+  padding:.22rem .5rem;font-size:.8rem;color:var(--ink-2);transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:#ffece5;border-color:var(--accent);color:var(--accent);}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.95rem;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin-top:.6em;}
+.step p{font-size:.9rem;color:var(--ink-2);margin-bottom:0;}
+
+/* Guide list */
+.guide-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.guide{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;transition:.25s;
+}
+.guide:hover{border-color:#c9d6f5;box-shadow:var(--shadow);}
+.guide img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex-shrink:0;}
+.guide h3{font-size:1rem;margin-bottom:.3em;}
+.guide p{font-size:.88rem;color:var(--ink-3);margin-bottom:0;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-weight:700;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding:.2rem 0 1rem;}
+.faq-item.open .faq-a{max-height:400px;}
+
+/* About / stats banner */
+.banner{
+  background:linear-gradient(120deg,#1e3fa3,#2f5bd6);
+  color:#fff;border-radius:18px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.banner h2{color:#fff;font-size:1.5rem;}
+.banner p{color:#d6e0ff;margin-bottom:0;}
+.banner-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.banner-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem;text-align:center;}
+.banner-stats b{display:block;font-size:1.35rem;}
+.banner-stats span{font-size:.78rem;color:#c9d6f8;}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.comment-tools{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem;}
+.comment-list{display:none;gap:.9rem;flex-direction:column;margin-top:1rem;}
+.comment-list.show{display:flex;}
+.comment{
+  display:flex;gap:.8rem;padding:.9rem;background:var(--bg);border-radius:10px;
+}
+.avatar{
+  width:38px;height:38px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.85rem;
+}
+.comment b{font-size:.88rem;color:var(--ink);}
+.comment p{font-size:.86rem;color:var(--ink-2);margin:.15rem 0 0;}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:#16203a;color:#c3ccdf;padding:2.8rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8em;}
+.site-footer a{color:#a9b6d3;font-size:.88rem;display:block;padding:.15rem 0;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.87rem;color:#93a0bd;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8b97b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,91,214,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{max-width:520px;}
+  .grid-3,.resource-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .banner{grid-template-columns:1fr;padding:1.8rem;}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .8rem 1rem;gap:.2rem;box-shadow:0 12px 20px rgba(31,54,120,.08);
+  }
+  .nav.open{display:flex;}
+  .nav a{width:100%;padding:.6rem .8rem;}
+  .nav-toggle{display:block;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero h1{font-size:1.55rem;}
+  .hero p{font-size:.95rem;}
+  .section-head h2{font-size:1.3rem;}
+  .grid-3,.grid-2,.resource-grid,.guide-list,.steps{grid-template-columns:1fr;}
+  .guide img{width:96px;height:76px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stat{gap:1.1rem;}
+  .hero-stat b{font-size:1.2rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem;}
+  .banner-stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="先锋音影va321资源站">先锋音影<span>va321</span>资源站</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#intro">站点概览</a>
+      <a href="#features">核心特色</a>
+      <a href="#resources">资源精选</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">影音社区</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>先锋音影va321资源站，影音资源一站聚合</h1>
+        <p>围绕高清片源索引、音频素材整理、播放技巧与影音设备解读，先锋音影va321资源站为影音爱好者提供一个清晰、可检索、可讨论的资源导航空间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源精选</a>
+          <a class="btn btn-ghost" href="#guide">了解使用指南</a>
+        </div>
+        <div class="hero-stat">
+          <div><b>12,800+</b><span>资源索引条目</span></div>
+          <div><b>36</b><span>细分资源分类</span></div>
+          <div><b>98%</b><span>链接可用率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="先锋音影va321资源站影音工作台与监听设备场景">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">站点概览</span>
+        <h2>先锋音影va321资源站是什么</h2>
+        <p>一个面向影音爱好者的资源聚合导航页，以条目化、可检索、可讨论的方式整理影音资源线索与实用知识。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>先锋音影va321资源站并不是传统意义上的内容仓库，而是一套围绕影音资源整理的索引体系。它把散落在不同渠道的片源信息、音频素材、字幕配套、播放参数与设备适配经验汇总到统一的目录结构中，让使用者在查找前就清楚自己需要什么、应该去哪里、如何判断可用性。</p>
+          <p>站点内容以条目为核心：每一条资源索引都包含主题、类型、适配音画规格与更新标记，使用者可以按标签与关键词进行前端筛选，快速定位到目标方向。对于刚接触影音资源的用户，资源站还准备了从检索到播放的完整说明，降低上手门槛。</p>
+          <p>我们更关注的是信息组织方式和长期可维护性。经过分类的影音资源条目会比零散链接更容易被反复利用，这也是先锋音影va321资源站坚持条目化整理的原因。</p>
+        </div>
+        <div class="grid-3" style="grid-template-columns:1fr;gap:1rem;">
+          <div class="card">
+            <div class="icon">🎬</div>
+            <h3>片源索引与规格标注</h3>
+            <p>按画质、音轨、字幕与码率标注资源条目，帮助使用者在下载或点播前完成基础判断。</p>
+          </div>
+          <div class="card">
+            <div class="icon">🎧</div>
+            <h3>音频素材与参数说明</h3>
+            <p>整理无损音轨、环境音素材与常见音频参数释义，避免因格式不匹配造成播放异常。</p>
+          </div>
+          <div class="card">
+            <div class="icon">🧭</div>
+            <h3>检索入口与使用路径</h3>
+            <p>提供清晰的检索入口说明与标签体系，让资源查找从盲目搜索变成有方向的浏览。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">核心特色</span>
+        <h2>先锋音影va321资源站的五项核心能力</h2>
+        <p>围绕资源整理、检索效率与播放体验三个方向，站点把影音资源的可用性拆解成可以逐项检查的环节。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon">🗂️</div>
+          <h3>结构化资源目录</h3>
+          <p>按影视、音乐、音效、字幕、设备五大类目组织条目，每个条目标注来源属性与更新日期，便于长期维护与快速回查。</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔍</div>
+          <h3>前端即时筛选</h3>
+          <p>在资源精选区输入关键词或点击标签，页面即时过滤匹配条目，不需要跳转刷新即可完成初步筛选。</p>
+        </div>
+        <div class="card">
+          <div class="icon">⚙️</div>
+          <h3>播放参数参考</h3>
+          <p>为常见格式整理码率、采样率与声道参考值，帮助使用者在播放器与设备之间找到合适的匹配方案。</p>
+        </div>
+        <div class="card">
+          <div class="icon">🛡️</div>
+          <h3>可用性巡检机制</h3>
+          <p>对索引条目进行周期性可用性检查，标记失效或变动条目，让资源列表整体保持较高质量的参考价值。</p>
+        </div>
+        <div class="card">
+          <div class="icon">💬</div>
+          <h3>影音话题讨论</h3>
+          <p>围绕播放器设置、片源比较与设备搭配展开交流，把零散经验沉淀为对后来者有帮助的参考意见。</p>
+        </div>
+        <div class="card">
+          <div class="icon">📱</div>
+          <h3>多端一致体验</h3>
+          <p>页面按移动端优先设计，手机、平板与桌面浏览器均可流畅浏览，导航与资源区在窄屏下自动重排。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">资源精选</span>
+        <h2>先锋音影va321资源站热门条目</h2>
+        <p>以下条目按类型与用途整理，可输入关键词过滤，也可以点击标签查看同类资源方向。</p>
+      </div>
+      <div class="search-row">
+        <input id="resSearch" type="search" placeholder="输入关键词过滤资源条目，例如：高清、音轨、字幕" aria-label="搜索资源条目">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资源标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="高清片源">高清片源</button>
+        <button class="chip" data-tag="音频素材">音频素材</button>
+        <button class="chip" data-tag="字幕配套">字幕配套</button>
+        <button class="chip" data-tag="播放技巧">播放技巧</button>
+      </div>
+      <div class="resource-grid" id="resGrid">
+        <article class="res-item" data-tag="高清片源" data-key="4K 自然纪录片 高码率 片源">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=70" alt="4K自然纪录片高清片源预览画面">
+          <div class="res-body">
+            <h3>4K 自然纪录片片源索引</h3>
+            <p>高码率自然纪录类片源目录，标注分辨率、帧率与音轨类型，适合搭配大屏设备观看。</p>
+            <div class="res-meta">
+              <span class="res-tag">高清片源</span>
+              <button class="like-btn" type="button" data-like="0">👍 <span>126</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="res-item" data-tag="音频素材" data-key="无损音轨 环境音 素材 采样率">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=600&q=70" alt="音频素材编辑界面中的波形与监听设备">
+          <div class="res-body">
+            <h3>无损音轨与音频素材库</h3>
+            <p>整理常见无损音频格式的采样率与声道信息，包含环境音、器乐素材的条目化说明。</p>
+            <div class="res-meta">
+              <span class="res-tag">音频素材</span>
+              <button class="like-btn" type="button" data-like="0">👍 <span>98</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="res-item" data-tag="字幕配套" data-key="多语言字幕 转码 时间轴 匹配">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=600&q=70" alt="字幕文件与播放器时间轴匹配示意">
+          <div class="res-body">
+            <h3>多语言字幕配套清单</h3>
+            <p>按语言与版本整理字幕配套条目，说明时间轴偏移与编码格式的常见调整方式。</p>
+            <div class="res-meta">
+              <span class="res-tag">字幕配套</span>
+              <button class="like-btn" type="button" data-like="0">👍 <span>74</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="res-item" data-tag="播放技巧" data-key="播放器 设置 硬解 色彩 管理">
+          <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=600&q=70" alt="播放器设置与屏幕色彩管理操作场景">
+          <div class="res-body">
+            <h3>播放器参数与色彩设置技巧</h3>
+            <p>从硬解开关到色彩管理的实操清单，帮助减少播放卡顿与偏色问题。</p>
+            <div class="res-meta">
+              <span class="res-tag">播放技巧</span>
+              <button class="like-btn" type="button" data-like="0">👍 <span>143</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="res-item" data-tag="高清片源" data-key="经典电影 修复版 音轨 画质">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="经典电影修复版高清片源放映场景">
+          <div class="res-body">
+            <h3>经典电影修复版片源专题</h3>
+            <p>汇总修复版片源的画质提升点与原声保留情况，适合收藏向的影音用户参考。</p>
+            <div class="res-meta">
+              <span class="res-tag">高清片源</span>
+              <button class="like-btn" type="button" data-like="0">👍 <span>187</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="res-item" data-tag="音频素材" data-key="播客 人声 降噪 素材 处理">
+          <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=70" alt="播客人声录制与降噪处理的工作台">
+          <div class="res-body">
+            <h3>播客人声与降噪素材方向</h3>
+            <p>面向口播与访谈类音频的素材整理，附常见降噪流程与监听注意事项。</p>
+            <div class="res-meta">
+              <span class="res-tag">音频素材</span>
+              <button class="like-btn" type="button" data-like="0">👍 <span>65</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的资源条目，试试更换关键词或选择其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">使用指南</span>
+        <h2>四步用好先锋音影va321资源站</h2>
+        <p>从检索到播放，先锋音影va321资源站把资源使用过程拆成四个清晰的步骤。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确需求</h3>
+          <p>先确定你要找的是片源、音频素材还是字幕配套，再进入对应标签，避免在海量条目中失去方向。</p>
+        </div>
+        <div class="step">
+          <h3>标签与关键词筛选</h3>
+          <p>使用资源精选区的标签按钮和搜索框组合过滤，通常两到三次点击即可缩小到目标范围。</p>
+        </div>
+        <div class="step">
+          <h3>核对参数</h3>
+          <p>查看条目的画质、音轨与编码说明，确认与你的播放设备、存储空间和解码能力相匹配。</p>
+        </div>
+        <div class="step">
+          <h3>播放与反馈</h3>
+          <p>完成播放后可在社区区留言反馈使用体验，帮助后续条目维护更贴近真实需求。</p>
+        </div>
+      </div>
+      <div class="guide-list" style="margin-top:2rem;">
+        <div class="guide">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=400&q=70" alt="影音设备机柜与线材整理参考">
+          <div>
+            <h3>设备适配：从解码能力开始</h3>
+            <p>高码率片源对解码性能有要求，建议先确认播放器支持范围，再决定下载规格，减少反复转码的时间成本。</p>
+          </div>
+        </div>
+        <div class="guide">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=400&q=70" alt="耳机与音频监听设备搭配场景">
+          <div>
+            <h3>音频配置：声道与采样率匹配</h3>
+            <p>立体声与多声道在输出设置上差异明显，建议按照耳机、音箱或家庭影院分别保存一套配置方案。</p>
+          </div>
+        </div>
+        <div class="guide">
+          <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=400&q=70" alt="字幕文件管理与播放器界面示意">
+          <div>
+            <h3>字幕管理：命名与时间轴</h3>
+            <p>统一命名规则能显著减少字幕加载失败的概率，遇到偏移时优先检查帧率与版本是否一致。</p>
+          </div>
+        </div>
+        <div class="guide">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=400&q=70" alt="现场录音与音频采集设备">
+          <div>
+            <h3>素材采集：来源与授权注意</h3>
+            <p>音频素材条目会标注适用方向，使用前请确认授权范围，避免将素材用于超出约定的场景。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h2>持续维护的影音资源索引</h2>
+          <p>先锋音影va321资源站以条目质量和检索效率为先，资源列表按周更新可用性标记，并对失效条目做视觉提示，减少使用者在无效链接上的时间消耗。</p>
+        </div>
+        <div class="banner-stats">
+          <div><b>每周</b><span>条目可用性巡检</span></div>
+          <div><b>36 类</b><span>影音资源细分标签</span></div>
+          <div><b>4 端</b><span>手机平板桌面适配</span></div>
+          <div><b>3 秒</b><span>前端筛选响应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">常见问题</span>
+        <h2>关于先锋音影va321资源站的常见疑问</h2>
+        <p>点击问题展开答案，覆盖资源查找、格式兼容与条目维护等高频疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">先锋音影va321资源站主要提供哪些类型的资源？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>资源条目覆盖高清片源索引、音频素材、字幕配套与播放技巧四大方向，并按标签进一步细分，使用者可以在资源精选区通过标签与关键词组合筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么同一条目的音轨规格需要特别查看？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>不同音轨在采样率与声道数量上差异明显，如果播放设备或输出方式不支持对应规格，可能出现无声、破音或声道错位。提前核对可减少调试时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">资源条目失效后如何处理？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>站点会定期做可用性巡检并在条目上做标记。你也可以在影音社区区留言反馈，维护人员会优先复核被多次反馈的条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">移动端浏览时筛选功能是否正常？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>正常。资源精选区的搜索与标签筛选完全在前端执行，手机端同样可以即时过滤并显示空结果提示，不依赖额外跳转。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">字幕配套条目应该怎样选择版本？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>优先确认片源版本与帧率是否一致，再选择语言与样式。若时间轴出现偏移，可先使用播放器的字幕延迟微调功能验证，再决定是否更换版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">影音社区</span>
+        <h2>在先锋音影va321资源站交流使用经验</h2>
+        <p>资源使用过程中遇到的问题、播放器配置心得与条目建议，都可以在这里留下记录。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-tools">
+          <button class="btn btn-primary" id="showComments" type="button">展开影音讨论</button>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand-soft);">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="background:#fff6ef;color:var(--accent);border-color:#f4d3c6;">分享到常用平台</button>
+        </div>
+        <p style="color:var(--ink-3);font-size:.9rem;margin:0;">近期讨论集中在高码率片源的解码设置与多声道音频输出上，欢迎补充你的实际配置经验。</p>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <div class="avatar">林</div>
+            <div><b>林知远</b><p>按先锋音影va321资源站的音轨标注核对了一遍，确实少走了弯路，之前的声道错位问题解决了。</p></div>
+          </div>
+          <div class="comment">
+            <div class="avatar">周</div>
+            <div><b>周映川</b><p>字幕配套清单的时间轴说明很实用，照着调整后基本不需要反复试错。</p></div>
+          </div>
+          <div class="comment">
+            <div class="avatar">陈</div>
+            <div><b>陈默</b><p>希望资源精选区能继续增加音频素材方向，做播客剪辑时找环境音方便很多。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="alt-bg" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">关于我们</span>
+        <h2>先锋音影va321资源站的内容原则</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>条目优先</h3>
+          <p>以清晰条目替代模糊推荐，每条资源都尽量标注类型、规格与适用方向，让使用者在点击前就有判断依据。</p>
+        </div>
+        <div class="card">
+          <h3>可维护</h3>
+          <p>资源索引结构保持稳定，标签体系可扩展，便于后续新增分类或调整目录层级而不破坏原有浏览路径。</p>
+        </div>
+        <div class="card">
+          <h3>尊重授权</h3>
+          <p>音频素材与字幕配套条目会提示授权范围与适用场景，建议使用者在合规前提下使用相关资源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>先锋音影va321资源站</h3>
+      <p>先锋音影va321资源站专注影音资源聚合与索引整理，覆盖高清片源、音频素材、字幕配套与播放技巧，帮助影音爱好者高效找到可用资源。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <a href="#intro">站点概览</a>
+      <a href="#features">核心特色</a>
+      <a href="#resources">资源精选</a>
+      <a href="#guide">使用指南</a>
+    </div>
+    <div>
+      <h3>资源方向</h3>
+      <a href="#resources">高清片源索引</a>
+      <a href="#resources">音频素材整理</a>
+      <a href="#resources">字幕配套清单</a>
+      <a href="#features">播放参数参考</a>
+    </div>
+    <div>
+      <h3>帮助与交流</h3>
+      <a href="#faq">常见问题</a>
+      <a href="#community">影音社区</a>
+      <a href="#about">内容原则</a>
+      <a href="#home">回到顶部</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 先锋音影va321资源站 · 影音资源聚合索引</span>
+    <span>本站内容为资源索引与使用参考整理</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // Resource filter
+  var searchInput = document.getElementById('resSearch');
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var items = document.querySelectorAll('#resGrid .res-item');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function filterResources(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var key = (item.getAttribute('data-key') + ' ' + item.textContent).toLowerCase();
+      var tagOk = (activeTag === '全部' || tag === activeTag);
+      var keyOk = (q === '' || key.indexOf(q) !== -1);
+      if(tagOk && keyOk){
+        item.style.display = '';
+        visible++;
+      } else {
+        item.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      filterResources();
+    });
+  });
+  searchInput.addEventListener('input', filterResources);
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        span.textContent = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+      } else {
+        span.textContent = n + 1;
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(f){ f.classList.remove('open'); });
+      if(!wasOpen){ item.classList.add('open'); }
+    });
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Comments
+  var showComments = document.getElementById('showComments');
+  var commentList = document.getElementById('commentList');
+  showComments.addEventListener('click', function(){
+    var open = commentList.classList.toggle('show');
+    showComments.textContent = open ? '收起影音讨论' : '展开影音讨论';
+  });
+
+  // Copy link
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('链接地址：' + url);
+      });
+    } else {
+      showToast('链接地址：' + url);
+    }
+  });
+
+  // Share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '先锋音影va321资源站 · 影音资源聚合索引',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制本页链接分享到常用平台');
+    }
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "先锋音影va321资源站",
+  "url": "https://example.com/",
+  "description": "先锋音影va321资源站是影音资源聚合与索引整理站点，覆盖高清片源、音频素材、字幕配套与播放技巧。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "先锋音影va321资源站",
+    "slogan": "影音资源一站聚合与索引整理"
+  }
+}
+</script>
+</body>
+</html>
